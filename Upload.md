@@ -5,7 +5,7 @@
 
 <img width="800" height="471" alt="Upload" src="https://github.com/user-attachments/assets/5888d03f-22c2-4515-9e57-5dda8bc16c89" />
 
-<img width="600" height="703" alt="CreatePR" src="https://github.com/user-attachments/assets/b51ab729-2149-437b-b926-95881f1c760f" />
+<img width="600" height="703" alt="CreatePR" src="https://github.com/user-attachments/assets/c352ba01-2360-4c6e-bc0d-205044751b28" />
 
 # 使い方
 
