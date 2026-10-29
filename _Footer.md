@@ -1,5 +1,5 @@
-[最新版をダウンロード](https://github.com/5kdn/DCS-Translation-Tool/releases/latest)
+[最新版をダウンロード](https://github.com/dcs-translation-japanese/DCS-Translation-Tool/releases/latest)
 
-[翻訳ファイルリポジトリ](https://github.com/5kdn/DCS-Translation-Japanese)
+[翻訳ファイルリポジトリ](https://github.com/dcs-translation-japanese/translations)
 
-[WEB UI](https://5kdn.github.io/DCS-Translation-Japanese-Downloader/)
+[WEB UI](https://dcs-translation-japanese.github.io/WebUI/)

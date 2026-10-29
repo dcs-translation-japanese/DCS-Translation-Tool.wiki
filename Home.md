@@ -2,7 +2,7 @@ DCS: World の日本語化を支援する 非公式 Windows用デスクトップ
 
 翻訳ファイルの取得・適用・投稿・翻訳の作成が1つのアプリで実行できます。
 
-[最新版をダウンロード](https://github.com/5kdn/DCS-Translation-Tool/releases/latest)
+[最新版をダウンロード](https://github.com/dcs-translation-japanese/DCS-Translation-Tool/releases/latest)
 
 <img width="800" height="471" alt="Main" src="https://github.com/user-attachments/assets/2776f231-f389-499c-ab73-7b571dbc726a" />
 
